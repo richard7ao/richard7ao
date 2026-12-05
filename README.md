@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/typing-dark.svg">
-  <img src="header/typing-light.svg" alt="Founding engineer in London. 7x hackathon winner. Building Tally Hub with a team of AI agents. Shipped Trackpad Pro for the Mac." width="640">
+  <img src="header/typing-light.svg" alt="Founding engineer in London. 7x hackathon winner. Building Tally Hub with a team of AI agents. Shipped Trackpad Pro for the Mac." width="62%">
 </picture>
 
 I'm a software engineer in London, and I like being engineer number one. I was the founding engineer at Serac Group, where I built the AWS pipelines that ingest UK planning applications (14M-record bursts at a 99.9% SLA) and AI agents that cut scraper-failure triage from a week to a day.
