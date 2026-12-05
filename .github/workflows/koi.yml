@@ -1,7 +1,12 @@
-# Redraws the koi in koi/koi.gif every night from yesterday's public GitHub activity.
-# git-koi by Anthony Yalong, MIT: https://github.com/yalongwastaken/git-koi
-# Vetted 5 Dec 2026: the Action downloads its own release binary (checksum-checked), reads public data with this
-# job's built-in token and writes koi/ in the workspace. No third-party secrets. Pinned to v1.0.2 by commit hash.
+# Redraws the profile's pictures every night from public GitHub activity:
+# - the koi (koi/koi.gif): git-koi by Anthony Yalong, MIT, https://github.com/yalongwastaken/git-koi
+#   Vetted 5 Dec 2026: the Action downloads its own release binary (checksum-checked), reads public data with this
+#   job's built-in token and writes koi/ in the workspace. Pinned to v1.0.2 by commit hash.
+# - the 3D contribution calendar (profile-3d-contrib/): github-profile-3d-contrib by yoshi389111, MIT,
+#   https://github.com/yoshi389111/github-profile-3d-contrib
+#   Vetted 6 Dec 2026: a Node action that reads api.github.com/graphql with this job's built-in token (no other
+#   network calls) and writes SVGs in the workspace. Pinned to v0.9.3 by commit hash.
+# No third-party secrets; the only write is the commit below, to this repository.
 name: Koi
 
 on:
@@ -10,7 +15,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write # only to commit koi/koi.gif back to this repository
+  contents: write # only to commit koi/ and profile-3d-contrib/ back to this repository
 
 concurrency: koi
 
@@ -24,14 +29,18 @@ jobs:
         with:
           body: white
           output-dir: koi
-      - name: Commit the koi if it changed
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit the pictures if they changed
         run: |
-          git add koi/koi.gif
+          git add koi/koi.gif profile-3d-contrib
           if git diff --cached --quiet; then
-            echo "The koi is unchanged; nothing to commit."
+            echo "Nothing changed; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "koi: draw the day's koi"
+          git commit --quiet --message "Draw the day's koi and calendar"
           git push --quiet
