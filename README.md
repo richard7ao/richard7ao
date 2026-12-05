@@ -23,6 +23,24 @@ Before all that, a BSc in Computer Science at King's College London, where I wro
 
 Say hi on [LinkedIn](https://www.linkedin.com/in/richard1ao/).
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,scala,react,nextjs,nodejs,pytorch,aws,postgres,graphql,docker,kubernetes,githubactions,rust,swift,tailwind&perline=9&theme=dark">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,scala,react,nextjs,nodejs,pytorch,aws,postgres,graphql,docker,kubernetes,githubactions,rust,swift,tailwind&perline=9&theme=light" alt="What I build with: Python, TypeScript, JavaScript, Scala, React, Next.js, Node.js, PyTorch, AWS, PostgreSQL, GraphQL, Docker, Kubernetes, GitHub Actions, Rust, Swift and Tailwind">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=richard7ao&theme=github-dark-blue&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=richard7ao&hide_border=true" width="49%" alt="My contributions since January 2025, and my current and longest streaks">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/langs-dark.svg">
+    <img src="cards/langs-light.svg" width="49%" alt="The languages I write most, by share of code">
+  </picture>
+</p>
+
 <img src="snake/snake.svg" width="100%" alt="My contribution graph as a game of Snake: the snake eats a year of commits, square by square">
 
 <picture>
@@ -30,4 +48,4 @@ Say hi on [LinkedIn](https://www.linkedin.com/in/richard1ao/).
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="My GitHub contributions over the last year as a turning 3D city of green bars, with my languages and activity" width="100%">
 </picture>
 
-<sub>Redrawn every night from my public activity: the koi by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>, the bonsai by <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a>, the snake by <a href="https://github.com/dahan8473/snake-and-commits">snake-and-commits</a> and the 3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> (all MIT).</sub>
+<sub>Redrawn every night from my public activity: the koi by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>, the bonsai by <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a>, the snake by <a href="https://github.com/dahan8473/snake-and-commits">snake-and-commits</a>, the 3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> and the languages by <a href="https://github.com/stats-organization/github-readme-stats-action">github-readme-stats</a>; the streak from <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a> and the icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (all MIT).</sub>
