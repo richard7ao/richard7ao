@@ -7,7 +7,7 @@ I'm a software engineer in London, and I like being engineer number one. I was t
 Now I build my own products, as founder, with a team of AI agents I run on Claktory:
 
 - **[Tally Hub](https://tally-hub.com)**: loyalty cards that live in Apple Wallet and Google Wallet, for independent cafés and shops. No app to download. React, Supabase, PassKit, Stripe.
-- **[Trackpad Pro](https://trackpad-pro-site.vercel.app)**: slide a finger along the left edge of your Mac's trackpad for brightness, the right edge for volume. Notarised, updates itself, and in release candidate now ([download](https://github.com/richard7ao/trackpad-pro-releases/releases)).
+- **[Trackpad Pro](https://trackpad-pro-site.vercel.app)**: slide a finger along the left edge of your Mac's trackpad for brightness, the right edge for volume. Notarised and self-updating; the release candidate is out now ([download](https://github.com/richard7ao/trackpad-pro-releases/releases)).
 
 My first hackathon was in April 2026. I've entered 15+ since, and placed in two:
 
