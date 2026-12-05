@@ -1,4 +1,4 @@
-<a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" align="right" width="256" alt="A pixel-art koi swimming, redrawn every night from my GitHub activity"></a>
+<a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" align="right" width="30%" alt="A pixel-art koi swimming, redrawn every night from my GitHub activity"></a>
 
 ### Hi, I'm Richard.
 
