@@ -1,10 +1,13 @@
-<a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" align="right" width="30%" alt="A pixel-art koi swimming, redrawn every night from my GitHub activity"></a>
+<p align="center">
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="44%" alt="My koi: a pixel-art fish that swims, redrawn every night from my GitHub activity"></a>
+  <a href="https://github.com/egorthinks/git-bonsai"><img src="bonsai/bonsai.gif" width="44%" alt="My bonsai: a pixel-art tree grown from my commit history, swaying in the wind"></a>
+</p>
 
 ### Hi, I'm Richard.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="header/typing-dark.svg">
-  <img src="header/typing-light.svg" alt="Founding engineer in London. 7x hackathon winner. Building Tally Hub with a team of AI agents. Shipped Trackpad Pro for the Mac." width="62%">
+  <img src="header/typing-light.svg" alt="Founding engineer in London. 7x hackathon winner. Building Tally Hub with a team of AI agents. Shipped Trackpad Pro for the Mac." width="640">
 </picture>
 
 I'm a software engineer in London, and I like being engineer number one. I was the founding engineer at Serac Group, where I built the AWS pipelines that ingest UK planning applications (14M-record bursts at a 99.9% SLA) and AI agents that cut scraper-failure triage from a week to a day.
@@ -20,9 +23,11 @@ Before all that, a BSc in Computer Science at King's College London, where I wro
 
 Say hi on [LinkedIn](https://www.linkedin.com/in/richard1ao/).
 
+<img src="snake/snake.svg" width="100%" alt="My contribution graph as a game of Snake: the snake eats a year of commits, square by square">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
   <img src="profile-3d-contrib/profile-green-animate.svg" alt="My GitHub contributions over the last year as a turning 3D city of green bars, with my languages and activity" width="100%">
 </picture>
 
-<sub>The koi is drawn by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a> (MIT) and the 3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> (MIT), both redrawn every night from my public activity.</sub>
+<sub>Redrawn every night from my public activity: the koi by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>, the bonsai by <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a>, the snake by <a href="https://github.com/dahan8473/snake-and-commits">snake-and-commits</a> and the 3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> (all MIT).</sub>
