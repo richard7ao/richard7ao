@@ -1,146 +1,51 @@
-<div align="center">
+<p align="center">
+  <a href="https://github.com/yalongwastaken/git-koi"><img src="koi/koi.gif" width="44%" alt="My koi: a pixel-art fish that swims, redrawn every night from my GitHub activity"></a>
+  <a href="https://github.com/egorthinks/git-bonsai"><img src="bonsai/bonsai.gif" width="44%" alt="My bonsai: a pixel-art tree grown from my commit history, swaying in the wind"></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&repeat=true&width=700&height=40&lines=Founding+Engineer+%E2%80%94+Distributed+Systems+%26+Backend+Infrastructure)](https://git.io/typing-svg)
+### Hi, I'm Richard.
 
-<img src="hero.png" width="200" height="200" style="border-radius: 50%;" alt="Richard Lao" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="header/typing-dark.svg">
+  <img src="header/typing-light.svg" alt="Founding engineer in London. 7x hackathon winner. Building Tally Hub with a team of AI agents. Shipped Trackpad Pro for the Mac." width="640">
+</picture>
 
-</div>
+I'm a software engineer in London, and I like being engineer number one. I was the founding engineer at Serac Group, where I built the AWS pipelines that ingest UK planning applications (14M-record bursts at a 99.9% SLA) and AI agents that cut scraper-failure triage from a week to a day.
 
-# Hi, I'm Richard 👋
+Now I build my own products, as founder, with a team of AI agents I run on Claktory:
 
-Founding engineer at a 15-person startup, owning distributed backend systems end-to-end from architecture through on-call. Shipped AWS event-driven pipelines sustaining 14M-record peak bursts across ~1B structured planning data fields, LLM classification infrastructure at ~90% accuracy, and internal AI agents that cut scraper-failure triage from a week to a day.
+- **[Tally Hub](https://tally-hub.com)**: loyalty cards that live in Apple Wallet and Google Wallet, for independent cafés and shops. No app to download. React, Supabase, PassKit, Stripe.
+- **[Trackpad Pro](https://trackpad-pro-site.vercel.app)**: slide a finger along the left edge of your Mac's trackpad for brightness, the right edge for volume. Notarised and self-updating; the release candidate is out now ([download](https://github.com/richard7ao/trackpad-pro-releases/releases)).
 
-<div align="center">
+I'm also a 7x hackathon winner.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/richard1ao)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://richard7ao-portfolio.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:richard@seractech.co.uk)
+Before all that, a BSc in Computer Science at King's College London, where I wrote a [compiler to LLVM](https://github.com/richard7ao/KCL_cfl_llvm) and a dissertation on [multi-agent reinforcement learning](https://github.com/richard7ao/KCL_gym_cooking).
 
-</div>
+Say hi on [LinkedIn](https://www.linkedin.com/in/richard1ao/).
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,scala,react,nextjs,nodejs,pytorch,aws,postgres,graphql,docker,kubernetes,githubactions,rust,swift,tailwind&perline=9&theme=dark">
+    <img src="https://skillicons.dev/icons?i=py,ts,js,scala,react,nextjs,nodejs,pytorch,aws,postgres,graphql,docker,kubernetes,githubactions,rust,swift,tailwind&perline=9&theme=light" alt="What I build with: Python, TypeScript, JavaScript, Scala, React, Next.js, Node.js, PyTorch, AWS, PostgreSQL, GraphQL, Docker, Kubernetes, GitHub Actions, Rust, Swift and Tailwind">
+  </picture>
+</p>
 
-## 🏆 Hackathon Wins
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=richard7ao&theme=github-dark-blue&hide_border=true">
+    <img src="https://streak-stats.demolab.com/?user=richard7ao&hide_border=true" width="49%" alt="My contributions since January 2025, and my current and longest streaks">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="cards/langs-dark.svg">
+    <img src="cards/langs-light.svg" width="49%" alt="The languages I write most, by share of code">
+  </picture>
+</p>
 
-###  CoWoS , AI for the Real World Hack
+<img src="snake/snake.svg" width="100%" alt="My contribution graph as a game of Snake: the snake eats a year of commits, square by square">
 
-*Operators & Friends · NEA · Transition · May 2026*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <img src="profile-3d-contrib/profile-green-animate.svg" alt="My GitHub contributions over the last year as a turning 3D city of green bars, with my languages and activity" width="100%">
+</picture>
 
-*Sponsored by OpenAI, Google DeepMind, Lovable, ElevenLabs and Encord*
-
-The autonomous AI process engineer for advanced semiconductor packaging. Detects defects on the line, diagnoses why the factory created them, and prescribes the corrective process change — closing a multi-week, multi-million-dollar root-cause loop in minutes.
-
-`React` · `Vite` · `FastAPI` · `PyTorch` · `Gemini` · `Encord` · `OpenAI`
-
-[**Repo →**](https://github.com/richard7ao/Hackathon_Real_World_Hack)
-
-###  PharmaBridge, Imperial College × National MedTech Foundation
-
-*Apr 2026 · Team Captain & Lead Engineer*
-
-Full-stack B2B pharmacy exchange for surplus medicine redistribution. Real-time inventory matching across pharmacies with a regulated transfer workflow. Next.js, Node.js.
-
-[**Repo →**](https://github.com/richard7ao/pharmabridge)
-
----
-
-## 🛠 Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-**Distributed Systems**
-
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
-![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=flat-square&logo=amazonsqs&logoColor=white)
-![API Gateway](https://img.shields.io/badge/API_Gateway-FF4F8B?style=flat-square&logo=amazonapigateway&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
-
-**Backend & Data**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**AI/ML**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
-**DevOps**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Bazel](https://img.shields.io/badge/Bazel-43A047?style=flat-square&logo=bazel&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🏭 Tier 1: Production & Full-Stack
-
-- **Serac Group** — Founding Software Engineer (Jan 2025 – Present). Event-driven AWS pipelines sustaining 14M-record peak bursts at 99.9% SLA. LLM classification over ~1B fields at ~90% accuracy. AI agents cutting scraper-failure triage from 1 week to 1 day. Reduced AWS spend ~28%.
-- **[emulsion](https://github.com/richard7ao/emulsion)** — Full-stack portfolio platform: Rust/Axum API, SwiftUI iOS app, SQLite WAL, FTS5 search, DashMap caching, UniFFI shared types.
-- **[e-commerce](https://github.com/richard7ao/e-commerce)** — Full-stack e-commerce platform: Next.js, Payload CMS, Stripe integration.
-
-### 🔬 Tier 2: Research & Side Projects
-
-- **[KCL_gym_cooking](https://github.com/richard7ao/KCL_gym_cooking)** — Multi-agent reinforcement learning in resource-scarce cooking environments. Final-year dissertation at King's College London. Python, PyTorch, OpenAI Gym.
-- **[golf-seg](https://github.com/richard7ao/golf-seg)** — Personal finance tracker with budget management, transaction logging, and gamification. Django.
-
-### 🎓 Tier 3: CS Fundamentals & Academic
-
-- **Compiler Pipeline** ([lexer-parser](https://github.com/richard7ao/KCL_cfl_lexer_parser) → [JVM backend](https://github.com/richard7ao/KCL_cfl_compiler) → [LLVM backend](https://github.com/richard7ao/KCL_cfl_llvm)) — Full compiler for the While/Fun languages: lexer, recursive descent parser, JVM bytecode via Jasmin, LLVM IR backend. Scala.
-- **[KCL_scala_functional](https://github.com/richard7ao/KCL_scala_functional)** — Functional programming: regex engine, Wordle solver, Knights Tour, Brainfuck interpreter. Scala.
-- **[KCL_cpp_data_structures](https://github.com/richard7ao/KCL_cpp_data_structures)** — Data structures and algorithms: linked lists, tree maps, Sudoku solvers, search strategies. C++.
-
-### ⚡ Tier 4: Hackathon Projects
-
-- **[triage-lab](https://github.com/richard7ao/triage-lab)** — AI-powered emergency department triage simulation. Structured clinical intake, batch evaluation harness, and transparent agent reasoning over MIMIC-IV-ED datasets. Next.js 16, Python, OpenReward.
-- **[bridge](https://github.com/richard7ao/bridge)** — Multi-agent deploy security war room built on Vercel WDK. Real-time threat detection and rehearsal system. Next.js, TypeScript.
-- **[MiFIR_Rejection_Remediation_Engine](https://github.com/richard7ao/MiFIR_Rejection_Remediation_Engine)** — AI agent pipeline for MiFIR trade rejection remediation. Automated regulatory compliance analysis. TypeScript, Python.
-- **[meridian-core-banking](https://github.com/richard7ao/meridian-core-banking)** — Core banking system prototype.
-- **[Hackathon_Tools](https://github.com/richard7ao/Hackathon_Tools)** — Reusable tooling, specs, and skills for rapid hackathon development.
-- **[Hackathon_Practice](https://github.com/richard7ao/Hackathon_Practice)** — Rapid prototyping playground.
-
----
-
-## 🔭 Currently Building
-
-- **Serac** — Scaling event-driven pipelines and LLM classification infrastructure
-- **Planda Portal** — Customer-facing portal for the Planda platform
-- **Planda Admin** — Internal admin dashboard and operational tooling
-- **Hackathons** — Competing in every hackathon I can get my hands on
-
----
-
-## 🤝 Connect With Me
-
-- 💼 [LinkedIn](https://linkedin.com/in/richard1ao)
-- 🌐 [Portfolio](https://richard7ao-portfolio.vercel.app)
-- 📧 [richard@seractech.co.uk](mailto:richard@seractech.co.uk)
-
----
-
-<div align="center">
-
-⭐ *If you find my work interesting, feel free to star and fork my repositories!*
-
-**Made with ❤️ in London** | Last Updated: May 2026
-
-</div>
+<sub>Redrawn every night from my public activity: the koi by <a href="https://github.com/yalongwastaken/git-koi">git-koi</a>, the bonsai by <a href="https://github.com/egorthinks/git-bonsai">git-bonsai</a>, the snake by <a href="https://github.com/dahan8473/snake-and-commits">snake-and-commits</a>, the 3D calendar by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">github-profile-3d-contrib</a> and the languages by <a href="https://github.com/stats-organization/github-readme-stats-action">github-readme-stats</a>; the streak from <a href="https://github.com/DenverCoder1/github-readme-streak-stats">streak-stats</a> and the icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (all MIT).</sub>

@@ -1,0 +1,80 @@
+# Redraws the profile's pictures every night from public GitHub activity:
+# - the koi (koi/koi.gif): git-koi by Anthony Yalong, MIT, https://github.com/yalongwastaken/git-koi
+#   Vetted 5 Dec 2026: the Action downloads its own release binary (checksum-checked), reads public data with this
+#   job's built-in token and writes koi/ in the workspace. Pinned to v1.0.2 by commit hash.
+# - the 3D contribution calendar (profile-3d-contrib/): github-profile-3d-contrib by yoshi389111, MIT,
+#   https://github.com/yoshi389111/github-profile-3d-contrib
+#   Vetted 6 Dec 2026: a Node action that reads api.github.com/graphql with this job's built-in token (no other
+#   network calls) and writes SVGs in the workspace. Pinned to v0.9.3 by commit hash.
+# - the bonsai (bonsai/): git-bonsai by Egor Fedorov, MIT, https://github.com/egorthinks/git-bonsai
+#   Vetted 6 Dec 2026: a Node action that reads api.github.com/graphql only; its own commit is turned off (the step
+#   below commits). Pinned to v1.0.0 by commit hash.
+# - the snake (snake/snake.svg): snake-and-commits by dahan8473, MIT, https://github.com/dahan8473/snake-and-commits
+#   Vetted 6 Dec 2026: one Python script (standard library only) that reads api.github.com/graphql with this job's
+#   token and writes one SVG. Pinned by commit hash.
+# - the languages card (cards/): github-readme-stats-action by stats-organization, MIT,
+#   https://github.com/stats-organization/github-readme-stats-action
+#   Vetted 6 Dec 2026: installs its own lockfile (frozen, no scripts) and renders with this job's token. Pinned to
+#   v2.1.1 by commit hash.
+# (The streak card and the tool icons are linked from their own MIT services: streak-stats.demolab.com and
+# skillicons.dev; nothing of ours goes to them.)
+# No third-party secrets; the only write is the commit below, to this repository.
+name: Koi
+
+on:
+  schedule:
+    - cron: "20 0 * * *" # just after midnight UTC, so the koi shows the day that just ended
+  workflow_dispatch:
+
+permissions:
+  contents: write # only to commit the pictures back to this repository
+
+concurrency: koi
+
+jobs:
+  koi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yalongwastaken/git-koi@7305e9b1fadee6f43d3b4fa543a25d4cde79856e # v1.0.2
+        with:
+          body: white
+          output-dir: koi
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - uses: egorthinks/git-bonsai@665258cab3f304cfb33a96fc7bf108cec1f452f3 # v1.0.0
+        with:
+          output-dir: bonsai
+          commit: "false"
+      - uses: dahan8473/snake-and-commits@4ec3eec8531727c9679cd9f8e1c7d60ba1dc7b23
+        with:
+          github_user: ${{ github.repository_owner }}
+          output: snake/snake.svg
+          theme: green
+          frame: "true"
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&card_width=420
+          path: cards/langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&card_width=420&theme=github_dark
+          path: cards/langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit the pictures if they changed
+        run: |
+          git add koi/koi.gif profile-3d-contrib bonsai snake cards
+          if git diff --cached --quiet; then
+            echo "Nothing changed; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet --message "Draw the day's koi, bonsai, snake and calendar"
+          git push --quiet
